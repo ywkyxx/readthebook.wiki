@@ -42,3 +42,5 @@ This is a normal paragraph:
 end code block.
 
 </code></pre>
+
+``` This is a normal paragraph: This is a code block. end code block. ```
