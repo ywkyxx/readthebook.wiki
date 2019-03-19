@@ -34,6 +34,11 @@ This is an H2
     	+ 3단계
             = 4단계
 
+This is a normal paragraph:
+
+    This is a code block.
+end code block.
+
 <pre><code>
 
 This is a normal paragraph:
